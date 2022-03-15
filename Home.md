@@ -2,4 +2,4 @@
 
 [Open Planets Foundation Software: FIDO](http://www.openplanetsfoundation.org/software/fido)
 
-[FIDO usage guide](http://wiki.opf-labs.org/display/TR/FIDO+usage+guide)
+[FIDO usage guide](http://wiki.opf-labs.org/display/KB/FIDO+usage+guide)
